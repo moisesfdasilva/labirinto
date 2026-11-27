@@ -22,3 +22,4 @@ $ streamlit run app.py
 - Instalação do pacote ESP32
 - Instalação da biblioteca ESP32Servo
 - Instalação da biblioteca DabbleESP32
+- Fazer upload do arquivo labirinto.ino para o ESP32
